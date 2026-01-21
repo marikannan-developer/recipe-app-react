@@ -1,0 +1,121 @@
+
+img {
+  margin-bottom: 15px;
+  box-shadow: 10px solid yellowgreen;
+  
+}
+
+
+.title {
+  font-size: 26px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+
+.level,
+.time {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: white;
+}
+
+.level {
+  background-color: #2196f3;
+}
+
+.time {
+  background-color: #4caf50;
+}
+
+
+.veg-nonveg {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  color: green;
+}
+
+
+.ingredients li{
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #a5a3a3;
+  border-radius: 6px;
+  font-size: 15px;
+  /* display: flex;
+  flex-direction: column; */
+}
+
+
+.instructions {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #e3f2fd;
+  border-left: 5px solid #2196f3;
+  border-radius: 6px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+
+.back{
+    background-color: yellowgreen;
+    color: #ffffff;
+    width: 80px;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 10px;
+    
+
+}
+
+
+/* Ingredients container */
+.ingredients {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+/* Each ingredient chip */
+.ingredient-chip {
+  background-color: #e0e0e0;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* Instructions list */
+.instructions {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.instructions li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* Headings */
+h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .ingredient-chip {
+    font-size: 12px;
+  }
+
+  .instructions li {
+    font-size: 14px;
+  }
+}
